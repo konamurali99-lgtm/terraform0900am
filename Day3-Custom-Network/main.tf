@@ -147,6 +147,6 @@ resource "aws_instance" "dev" {
 }
 
 resource "aws_s3_bucket" "dev" {
-    bucket = "konabucket"
+    bucket = "kona99bucket"
   
 }

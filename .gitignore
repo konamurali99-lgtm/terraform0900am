@@ -1,0 +1,22 @@
+# Local Terraform directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tf
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Documents
+*.doc
+
+# Sensitive credentials
+*.pem
+*.key
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc

@@ -9,3 +9,7 @@ resource "aws_subnet" "mypvtsubnet" {
   vpc_id = aws_vpc.kona.id
   cidr_block = "10.0.0.0/24"
 }
+
+resource "aws_s3_bucket" "name" {
+bucket = "kona99bucket-test"  
+}

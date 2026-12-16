@@ -13,3 +13,7 @@ resource "aws_subnet" "mypvtsubnet" {
 resource "aws_s3_bucket" "name" {
 bucket = "kona99bucket-test"  
 }
+
+resource "aws_sns_topic" "name" {
+  name = "test-topic"
+}
